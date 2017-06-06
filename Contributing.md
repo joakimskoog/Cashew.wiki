@@ -1,4 +1,4 @@
-The general process for working with Polly is:
+If you're interested in contributing something awesome to Cashew, refer to the below mentioned process:
 
 1. Find something interesting [to do](https://github.com/joakimskoog/Cashew/issues)
 2. Fork on Github
