@@ -4,7 +4,7 @@ This page will teach you how to configure Cashew if you're using [CacheManager](
 The following example is done by creating all dependencies by hand, note that whis would be much shorter if you would use an IoC-container.
 
 ```csharp
-//We like CacheManager so much that we want to use it as our cache library.
+//We like CacheManager so much that we want to use it as our cache library. We're only interested in the in memory cache!
 var config = new ConfigurationBuilder()
     .WithSystemRuntimeCacheHandle()
     .Build();
