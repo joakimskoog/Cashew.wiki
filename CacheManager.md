@@ -26,5 +26,3 @@ var httpClient = new HttpClient(httpCachingHandler);
 ```
 
 As mentioned above this process can be simplified if you use an IoC-container or don't use `CacheManager`.
-
-For more information on how to configure CacheManager, please refer to [this](http://cachemanager.michaco.net/Documentation/CacheManagerConfiguration).
