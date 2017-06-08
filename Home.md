@@ -6,5 +6,5 @@ This wiki will cover detailed information about Cashe, as well as information on
 1. [[Contributing]]
 1. **Configuration**
    - [[CacheManager]]
-   - [[Custom]]
+   - [[Custom cache]]
 1. [[Customisation]]
