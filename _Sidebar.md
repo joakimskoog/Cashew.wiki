@@ -3,5 +3,5 @@
 1. [[Contributing]]
 1. **Configuration**
    - [[CacheManager]]
-   - [[Custom]]
+   - [[Custom cache]]
 1. [[Customisation]]
