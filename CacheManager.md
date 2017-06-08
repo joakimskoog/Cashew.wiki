@@ -1,4 +1,4 @@
-# Configurating with CacheManager
+# Configuration with CacheManager
 This page will teach you how to configure Cashew if you're using [CacheManager](https://github.com/MichaCo/CacheManager). Note that `CacheManager` has a bunch of different configuration options and this guide will only show one, if you're interested in more in-depth information on how to configure `CacheManager` please check out their awesome [documentation](http://cachemanager.michaco.net/documentation/CacheManagerConfiguration).
 
 The following example is done by creating all dependencies by hand, note that whis would be much shorter if you would use an IoC-container.
