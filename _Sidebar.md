@@ -2,4 +2,5 @@
 1. [[Home]]
 1. [[Contributing]]
 1. **Configuration**
-   - [[tbd]]
+   - [[CacheManager]]
+   - [[Custom]]
