@@ -24,5 +24,3 @@ var httpCachingHandler = new HttpCachingHandler(cacheAdapter, keyStrategy);
 //We're now ready to create our HttpClient and start sending requests with awesome built-in caching functionality!
 var httpClient = new HttpClient(httpCachingHandler);
 ```
-
-As mentioned above this process can be simplified if you use an IoC-container or don't use `CacheManager`.
