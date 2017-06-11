@@ -80,5 +80,3 @@ var keyStrategy = new HttpStandardKeyStrategy(simpleCache);
 //Pass our cache into the HttpCachingHandler and we're good to go!
 var httpCachingHandler = new HttpCachingHandler(simpleCache, keyStrategy); 
 ```
-
-//todo: More information here
