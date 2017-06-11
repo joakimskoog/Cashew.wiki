@@ -11,7 +11,7 @@ public HttpStatusCode[] CacheableStatusCodes { get; set; } = {
 };
 ```
 
-If you want to change which status codes are cacheable, you can do it by as shown be below:
+If you want to change which status codes are cacheable, you can do it as shown be below:
 
 ```csharp
 //We only want to cache responses with status 200
