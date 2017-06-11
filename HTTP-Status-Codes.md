@@ -16,7 +16,7 @@ HttpStatusCode.RequestUriTooLong,
 HttpStatusCode.NotImplemented,
 ```
 
-If you want to change which status codes are cacheable, you can do it as shown be below:
+If you want to change which status codes are cacheable, you can do it by setting the `CacheableStatusCodes` property on your `HttpCachingHandler` instance as shown below:
 
 ```csharp
 //We only want to cache responses with status 200
