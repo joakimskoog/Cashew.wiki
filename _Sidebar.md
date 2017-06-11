@@ -4,4 +4,4 @@
 1. **Configuration**
    - [[CacheManager]]
    - [[Custom cache]]
-1. [[Customisation]]
+   - [[CacheKeyStrategy]]
