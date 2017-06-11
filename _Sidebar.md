@@ -6,4 +6,4 @@
    - [[Custom cache]]
    - [[CacheKeyStrategy]]
    - [[HTTP Status Codes]]
-   - [[Frequently Asked Questions]]
+1. [[Frequently Asked Questions]]
