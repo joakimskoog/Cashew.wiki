@@ -5,4 +5,4 @@
    - [[CacheManager]]
    - [[Custom cache]]
    - [[CacheKeyStrategy]]
-   - [[HTTP-Status-Codes]]
+   - [[HTTP Status Codes]]
