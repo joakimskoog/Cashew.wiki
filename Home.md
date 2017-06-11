@@ -9,3 +9,4 @@ This wiki will cover detailed information about Cashe, as well as information on
    - [[Custom cache]]
    - [[CacheKeyStrategy]]
    - [[HTTP Status Codes]]
+1. [[Frequently Asked Questions]]
