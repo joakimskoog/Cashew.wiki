@@ -18,4 +18,4 @@ A: The focus of Cashew is on the HTTP part of caching and not on how stuff is st
 
 **A:** Well, that's a great question! CacheCow is great for many things but my opinion is that its functionality is spread too thin. It has to maintain functionality for client, server and a lots of different cache implementations resulting in a risk of having more bugs and less attention to details. It also has no support for .NET Standard meaning that it can only run on Windows.
 
-Cashew does not have this problem because it only focuses on what's important, the HTTP caching! We let others take care of how things are stored which guarantees great results!
+Cashew does not have this problem since we're focusing on one thing, and one thing only, really great HTTP caching! We let others take care of how things are stored which guarantees great results by not having any half-arsed implementations that are not maintained!
