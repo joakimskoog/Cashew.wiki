@@ -1,6 +1,6 @@
 # Configuration with ICacheKeyStrategy
 
-The second interface main part of Cashew is the interface `ICacheKeyStrategy` which is used to create cache keys from a `HttpRequestMessage` and a `HttpResponseMessage`.
+The second main part of Cashew is the interface `ICacheKeyStrategy` which is used to create cache keys from a `HttpRequestMessage` and a `HttpResponseMessage`.
 
 The default implementation is called `HttpStandardKeyStrategy` which is a HTTP standard compliant strategy for creating cache keys. It also has support for the vary header!
 
