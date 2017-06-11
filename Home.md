@@ -7,4 +7,5 @@ This wiki will cover detailed information about Cashe, as well as information on
 1. **Configuration**
    - [[CacheManager]]
    - [[Custom cache]]
+   - [[CacheKeyStrategy]]
 1. [[Customisation]]
